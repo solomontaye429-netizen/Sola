@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Solomon Taye | Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1 style="color: white;">SOLO WEBSITE</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a class="active" href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section >
+      <h1>MY DATABASE Projects</h1>
+      <h3>Project Title: LAUNDRY MANAGEMENT SYSTEM</h3>
+      <h2>WELCOME TO MY LAUNDRY PROJECT</h2>
+    </section>
+
+    <section>
+      <h2>Project Purpose</h2>
+      <ul class="skill-list">
+        <li>Customer Management</li>
+        <li>Order Management</li>
+        <li>Inventory Management</li>
+        <li>Service Management</li>
+        <li>Operational Efficiency</li>
+        <li>Customer Experience</li>
+        <li>Payment Processing</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          
+          <img src="scrn2.jpg" alt="Project 1 Screenshot" class="project-img">
+          <div class="project-content">
+            <h3>Logical Database Designs</h3>
+            <p>Logical database design is the process of converting a conceptual data model 
+              (focused on high-level business entities and relationships) into a logical data 
+              model, which describes the data structure in more technical terms — usually 
+              tables, columns, keys, and relationships.</p>
+          
+        </div>
+        </div>
+
+        <div class="project-card">
+          <img src="scr1.jpg" alt="Project 2 Screenshot" class="project-img">
+          <div class="project-content">
+            <h3>Laundry Management System</h3>
+            <p>A database project for managing laundry operations including customer orders, inventory, and payments.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="scrn3.jpg" alt="Project 3 Screenshot" class="project-img">
+          <div class="project-content">
+            <h3>Entity-Relations Diagram</h3>
+            <p>An Entity-Relationship Diagram (ERD) is a visual representation of the data and 
+              the relationships between entities in a database system.</p>
+          </div>
+          
+<script>
+  window.onload = function() {
+    alert("Welcome to my  Project PAGES!");
+  };
+
+  // Select all project cards
+  const cards = document.querySelectorAll('.project-card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      // Toggle the active class on click
+      card.classList.toggle('active');
+    });
+
+    // Optional: small color pulse on hover
+    card.addEventListener('mouseenter', () => {
+      card.classList.add('hovered');
+    });
+    card.addEventListener('mouseleave', () => {
+      card.classList.remove('hovered');
+    });
+  });
+</script>
+
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main class="container">
+    <section >
+      <h1>MY OOP PROJECTS</h1>
+      <h3>Project Title: STUDENT GRADING SYSTEM</h3>
+      <h2>WELCOME TO MY STUDENT GRADING SYSTEM</h2>
+    </section>
+
+    <section>
+      <h2>Project Purpose</h2>
+      <ul class="skill-list">
+        <li>For Educators (Teachers and Faculty)</li>
+        <li>For Students</li>
+        <li>For Administratorss(Schools and Institutions)</li>
+        <li>For Parents and Guardians</li>
+        <li>Core Technical Purposes</li>
+       
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          
+          <img src="oop1.png" alt="Project 1 Screenshot" class="project-img">
+          <div class="project-content"> </div>
+        </div>
+
+        <div class="project-card">
+          <img src="oop2.png" alt="Project 2 Screenshot" class="project-img">
+          
+        </div>
+
+        <div class="project-card">
+          <img src="OOP3.png" alt="Project 2 Screenshot" class="project-img">
+          
+        </div>
+
+           
+          
+          
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container header-content">
+      
+    <div class="footer-content">
+      <p>&copy; 2025 Solomon Taye. All rights reserved.</p>
+    </div>
+  </footer>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>

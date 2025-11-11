@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solomon Taye | About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1 style="color: white;">SOLO WEBSITE</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+
+<script>
+  window.onload = function() {
+    alert("Welcome to my ABOUT PAGES!");
+  };
+
+  // Select all project cards
+  const cards = document.querySelectorAll('.project-card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      // Toggle the active class on click
+      card.classList.toggle('active');
+    });
+
+    // Optional: small color pulse on hover
+    card.addEventListener('mouseenter', () => {
+      card.classList.add('hovered');
+    });
+    card.addEventListener('mouseleave', () => {
+      card.classList.remove('hovered');
+    });
+  });
+</script>
+
+
+
+
+  <main class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>I am Solomon Taye, a motivated and creative web developer who enjoys solving problems and learning new technologies. My interests include front-end design, user experience, and JavaScript programming.</p>
+      <p>I'm passionate about technology, programming, and problem-solving. As I continue my studies, I'm exploring different areas of computer science with a particular interest in software development, web technologies, and artificial intelligence. I'm always eager to learn new skills and contribute to exciting projects.</p>
+    </section>
+
+    <section>
+      <h2>My Goals</h2>
+      <p>My goal is to become a full-stack developer and contribute to innovative 
+        web solutions that make a difference.</p>
+        
+    </section>
+
+    <section>
+      <h2 >Personal Background</h2>
+      <div class="education-item">
+        <h3>Full Name</h3>
+        <p>Solomon Taye</p>
+      </div>
+
+      </section>
+      <section>
+      <div class="education-item">
+        <h3>Date of Birth</h3>
+        <p>1995/04/04 (Ethiopian Calendar)</p>
+      </div>
+        </section>
+
+      <section>
+      <div class="education-item">
+        <h3>Place of Origin</h3>
+        <p>Dawuro Zone, Tarcha Region, Ethiopia</p>
+      </div>
+       </section>
+      
+      <section>
+      <div class="education-item">
+        <h3>Native Language</h3>
+        <p>Dawuregna</p>
+      </div>
+        </section>
+       
+        <section>
+      <div class="education-item">
+        <h3>Education Level</h3>
+        <p>Completed 12th Grade (Secondary School)</p>
+        <p>Currently a 3rd-year Computer Science Student at WSU (Wolaita Sodo University) Campus</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="education-item">
+      <h2>Faith & Interests</h2>
+      <p>My faith is central to my life, and I strive to integrate it with my tech skills. I believe that technology can be used to make a positive impact in the world when guided by strong moral principles.</p>
+      </div>
+       
+    </section>
+    <section>
+      <img src="SOLINTR.png" alt="Solomon Taye" class="profile">
+    </section>
+     <section>
+     <img src="SOL.png" alt="Solomon Taye" class="profile">
+    </section>
+  </main>
+
+  <footer>
+    
+    <div class="footer-content">
+      <p>&copy; 2025 Solomon Taye. All rights reserved.</p>
+      <p>solomontaye429@gmail.com</p>
+      
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="server.js"></script>
+  
+</body>
+</html>

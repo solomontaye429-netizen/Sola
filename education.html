@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solomon Taye | Education</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1 style="color: white;">SOLO WEBSITE</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+   
+  <script>
+  window.onload = function() {
+    alert("Welcome to my EDUCATIONS PAGES!");
+  };
+
+  // Select all project cards
+  const cards = document.querySelectorAll('.project-card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      // Toggle the active class on click
+      card.classList.toggle('active');
+    });
+
+    // Optional: small color pulse on hover
+    card.addEventListener('mouseenter', () => {
+      card.classList.add('hovered');
+    });
+    card.addEventListener('mouseleave', () => {
+      card.classList.remove('hovered');
+    });
+  });
+</script>
+       
+
+
+  <main class="container">
+    <section>
+      <h2>Education Background</h2>
+      <div class="education-item">
+        <h3>Bachelor of Science in Computer Science</h3>
+        <p><strong>Institution:</strong> Wolaita Sodo University</p>
+        <p><strong>Duration:</strong> 2016 - Present</p>
+        <p><strong>Status:</strong> 3rd Year Student</p>
+      </div>
+
+      <div class="education-item">
+        <h3>High School Diploma</h3>
+        <p><strong>Institution:</strong> Tarcha High School</p>
+        <p><strong>Duration:</strong> 2011 - 2014</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Detailed Education History</h2>
+      <table class="education-table">
+        <tr>
+          <th>SCHOOL NAME</th>
+          <th>YEAR</th>
+          <th>GRADE/LEVEL</th>
+        </tr>
+        <tr>
+          <td>SORE ACADEMIC</td>
+          <td>2003-2010</td>
+          <td>1-8</td>
+        </tr>
+        <tr>
+          <td>AKEKA ACADEMIC</td>
+          <td>2011-2014</td>
+          <td>9-12</td>
+        </tr>
+        <tr>
+          <td>WSU DAWURO TARCHA CAMPUS</td>
+          <td>2015 full & 2016 half</td>
+          <td>REMEDIAL & FRESHMAN</td>
+        </tr>
+        <tr>
+          <td>WSU MAIN CAMPUS</td>
+          <td>2016 half & 2017 full</td>
+          <td>FREE ENGINEERING & CS 2ND YEAR</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    
+    <div class="footer-content">
+      <p>&copy; 2025 Solomon Taye. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

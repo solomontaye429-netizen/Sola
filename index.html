@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solomon Taye | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body >
+
+  <header>
+    <div class="container header-content">
+      <h1 style="color: white;">WELCOME TO MY WEBSITE</h1>
+      <nav>
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+   <script>
+  window.onload = function() {
+    alert("Welcome to my HOME PAGES!");
+  };
+
+  // Select all project cards
+  const cards = document.querySelectorAll('.project-card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      // Toggle the active class on click
+      card.classList.toggle('active');
+    });
+
+    // Optional: small color pulse on hover
+    card.addEventListener('mouseenter', () => {
+      card.classList.add('hovered');
+    });
+    card.addEventListener('mouseleave', () => {
+      card.classList.remove('hovered');
+    });
+  });
+</script>
+
+
+
+
+        
+  <main class="container">
+    <section class="intro">
+      <img src="profile sol.png" alt="Solomon Taye" class="profile-img">
+      <h2 >Hello, I'm <span class="highlight">Solomon Taye</span></h2>
+      <p>I'm a 3rd-year Computer Science student at Wolaita Sodo University with a passion for web development and technology. I believe deeply in God and love to worship Him.</p>
+      <p>Welcome to my personal website where you can learn more about my background, skills, and projects.</p>
+    </section>
+  </main>
+
+  <footer>
+    
+    <div class="footer-content">
+      <p>Thank you for visiting my personal website — feel free to look around and connect with me!</p>
+      <div class="contact-info">
+        <p><strong>Email:</strong><a href="solomontaye429@gmail.com"></a> solomontaye429@gmail.com</p>
+        <p><strong>Phone:</strong> 0993212231 or 0907116542</p>
+      </div>
+      <p>&copy; 2025 Solomon Taye. All rights reserved.</p>
+    </div>
+     
+    
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
